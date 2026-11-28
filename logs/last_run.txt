@@ -1,4 +1,4 @@
-Run 2026-11-27 14:25 PST
+Run 2026-11-28 13:27 PST
 
 SOURCE                       STATUS    FETCHED  IN AREA  ENTRY
 Airbnb                       ok            200       46      0
@@ -8,9 +8,9 @@ Dropbox                      ok             51       36      1
 Stripe                       ok            771      320     11
 Instacart                    ok             97       95      0
 Figma                        ok            140      100      1
-Gusto                        ok             86       86      2
+Gusto                        ok             85       85      2
 Reddit                       ok            149      132      0
-Samsara                      ok            292      223     12
+Samsara                      ok            300      223     12
 Databricks                   ok            889      477      4
 Asana                        ok            107       41      2
 Twitch                       ok             54       53      3
@@ -20,7 +20,7 @@ Khan Academy                 ok              5        5      0
 Wikimedia Foundation         ok             13       13      1
 Mozilla                      ok            153       41      0
 Code for America             ok             11       11      0
-Robinhood                    ok            161      145      6
+Robinhood                    ok            162      146      6
 Chime                        ok             76       76      4
 Brex                         ok            266      255     14
 Affirm                       ok            218      160      4
@@ -45,7 +45,7 @@ OpenAI                       ok            876      672      2
 Hims & Hers                  ok            140      125     12
 USAJobs (federal)            skipped         0        0      0   USAJOBS_API_KEY / USAJOBS_EMAIL not set
 
-Listings on site: 184  (new today: 6, removed as closed/expired: 2, carried over from failed sources: 0)
+Listings on site: 184  (new today: 0, removed as closed/expired: 0, carried over from failed sources: 0)
 
 CHECK THESE SOURCES:
   - MasterClass: returned 0 postings (board slug may have changed)
