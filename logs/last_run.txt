@@ -1,51 +1,51 @@
-Run 2026-12-20 10:03 PST
+Run 2026-12-21 13:54 PST
 
 SOURCE                       STATUS    FETCHED  IN AREA  ENTRY
-Airbnb                       ok            190       72      0
-Pinterest                    ok            129       99      0
-Lyft                         ok            141       75      7
+Airbnb                       ok            192       78      0
+Pinterest                    ok            127       99      0
+Lyft                         ok            142       77      7
 Dropbox                      ok             78       67      0
-Stripe                       ok            740      300      4
-Instacart                    ok             82       81      0
+Stripe                       ok            733      296      4
+Instacart                    ok             72       71      1
 Figma                        ok            152      106      1
-Gusto                        ok             82       82      2
-Reddit                       ok            175      147      0
-Samsara                      ok            308      246      7
-Databricks                   ok            744      382      0
-Asana                        ok            116       41      0
-Twitch                       ok             46       46      5
+Gusto                        ok             84       84      3
+Reddit                       ok            174      145      0
+Samsara                      ok            314      250      7
+Databricks                   ok            730      377      0
+Asana                        ok            117       44      0
+Twitch                       ok             46       46      3
 Glossier                     ok              9        9      0
-Calm                         ok              3        3      0
+Calm                         ok              2        2      0
 Khan Academy                 ok              5        5      0
-Wikimedia Foundation         ok             14       14      1
-Mozilla                      ok            152       40      0
-Code for America             ok              8        8      0
-Robinhood                    ok            215      197     33
+Wikimedia Foundation         ok             15       15      1
+Mozilla                      ok            156       39      0
+Code for America             ok              6        6      0
+Robinhood                    ok            214      196     33
 Chime                        ok             76       76      2
-Brex                         ok            278      263      9
-Affirm                       ok            218      151      6
-SoFi                         ok             67       53      2
-One Medical                  ok            290      289     37
+Brex                         ok            280      265      9
+Affirm                       ok            215      150      5
+SoFi                         ok             72       57      2
+One Medical                  ok            290      289     38
 Coursera                     ok              0        0      0
 Duolingo                     ok             61       49      3
 MasterClass                  ok              0        0      0
 Outschool                    error           0        0      0   HTTPError: HTTP Error 404: Not Found
 Guild                        ok              2        1      0
-Twist Bioscience             ok             69       62     14
+Twist Bioscience             ok             68       61     15
 Vox Media                    ok             23       23      1
-Faire                        ok             69       60      1
-Sweetgreen                   ok             60       60      1
-DoorDash                     ok            388      388     11
+Faire                        ok             70       61      2
+Sweetgreen                   ok             56       56      2
+DoorDash                     ok            386      386      9
 ACLU                         ok             16       16      1
-Palantir                     ok            315      246      3
-Zoox                         ok            273      271      0
-Notion                       ok            172       91      4
-Ramp                         ok            183      161     12
-OpenAI                       ok            904      667      2
-Hims & Hers                  ok            147      136     16
+Palantir                     ok            315      246      2
+Zoox                         ok            275      273      0
+Notion                       ok            174       93      5
+Ramp                         ok            181      159     12
+OpenAI                       ok            895      659      2
+Hims & Hers                  ok            151      140     17
 USAJobs (federal)            skipped         0        0      0   USAJOBS_API_KEY / USAJOBS_EMAIL not set
 
-Listings on site: 173  (new today: 2, removed as closed/expired: 3, carried over from failed sources: 0)
+Listings on site: 175  (new today: 10, removed as closed/expired: 8, carried over from failed sources: 0)
 
 CHECK THESE SOURCES:
   - Coursera: returned 0 postings (board slug may have changed)
