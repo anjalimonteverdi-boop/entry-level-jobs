@@ -1,17 +1,17 @@
-Run 2026-12-28 15:35 PST
+Run 2026-12-29 13:00 PST
 
 SOURCE                       STATUS    FETCHED  IN AREA  ENTRY
-Airbnb                       ok            198       83      1
+Airbnb                       ok            196       82      1
 Pinterest                    ok            135       96      0
-Lyft                         ok            148       78      7
-Dropbox                      ok             84       73      0
-Stripe                       ok            721      292      4
+Lyft                         ok            149       79      3
+Dropbox                      ok             87       75      0
+Stripe                       ok            720      290      4
 Instacart                    ok             69       69      0
 Figma                        ok            152      106      1
-Gusto                        ok             85       85      4
+Gusto                        ok             86       86      4
 Reddit                       ok            167      140      0
-Samsara                      ok            319      254      2
-Databricks                   ok            701      361      0
+Samsara                      ok            314      251      2
+Databricks                   ok            688      357      0
 Asana                        ok            117       45      0
 Twitch                       ok             46       46      3
 Glossier                     ok             11       11      1
@@ -20,18 +20,18 @@ Khan Academy                 ok              5        5      0
 Wikimedia Foundation         ok             17       17      2
 Mozilla                      ok            129       21      0
 Code for America             ok              7        7      0
-Robinhood                    ok            214      194     31
+Robinhood                    ok            216      196     31
 Chime                        ok             75       75      3
 Brex                         ok            283      268      9
-Affirm                       ok            197      139      5
-SoFi                         ok             75       58      2
+Affirm                       ok            199      141      5
+SoFi                         ok             77       60      2
 One Medical                  ok            278      277     36
 Coursera                     error           0        0      0   HTTPError: HTTP Error 404: Not Found
 Duolingo                     ok             61       49      3
 MasterClass                  ok              0        0      0
 Outschool                    error           0        0      0   HTTPError: HTTP Error 404: Not Found
 Guild                        ok              2        1      0
-Twist Bioscience             ok             67       60     12
+Twist Bioscience             ok             66       59     11
 Vox Media                    ok             23       23      1
 Faire                        ok             69       61      2
 Sweetgreen                   ok             56       56      2
@@ -42,10 +42,10 @@ Zoox                         ok            284      282      0
 Notion                       ok            174       94      5
 Ramp                         ok            178      156     11
 OpenAI                       ok            874      638      2
-Hims & Hers                  ok            142      131     17
+Hims & Hers                  ok            143      132     17
 USAJobs (federal)            skipped         0        0      0   USAJOBS_API_KEY / USAJOBS_EMAIL not set
 
-Listings on site: 169  (new today: 7, removed as closed/expired: 3, carried over from failed sources: 0)
+Listings on site: 167  (new today: 3, removed as closed/expired: 5, carried over from failed sources: 0)
 
 CHECK THESE SOURCES:
   - Coursera: ERROR HTTPError: HTTP Error 404: Not Found
