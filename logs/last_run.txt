@@ -1,16 +1,16 @@
-Run 2026-12-31 12:44 PST
+Run 2027-01-01 13:05 PST
 
 SOURCE                       STATUS    FETCHED  IN AREA  ENTRY
 Airbnb                       ok            197       83      1
-Pinterest                    ok            135       96      0
+Pinterest                    ok            136       96      0
 Lyft                         ok            155       85      5
-Dropbox                      ok             87       75      0
+Dropbox                      ok             88       76      0
 Stripe                       ok            717      288      4
 Instacart                    ok             69       69      0
 Figma                        ok            152      106      1
 Gusto                        ok             85       85      4
 Reddit                       ok            167      140      0
-Samsara                      ok            307      249      2
+Samsara                      ok            306      250      2
 Databricks                   ok            683      356      1
 Asana                        ok            116       48      0
 Twitch                       ok             46       46      3
@@ -20,12 +20,12 @@ Khan Academy                 ok              5        5      0
 Wikimedia Foundation         ok             17       17      2
 Mozilla                      ok            119       11      0
 Code for America             ok              7        7      0
-Robinhood                    ok            214      194     30
+Robinhood                    ok            201      181     16
 Chime                        ok             75       75      3
 Brex                         ok            283      268      9
 Affirm                       ok            194      137      5
 SoFi                         ok             78       61      2
-One Medical                  ok            284      283     38
+One Medical                  ok            283      282     37
 Coursera                     error           0        0      0   HTTPError: HTTP Error 404: Not Found
 Duolingo                     ok             61       49      3
 MasterClass                  ok              0        0      0
@@ -35,7 +35,7 @@ Twist Bioscience             ok             64       57     11
 Vox Media                    ok             23       23      1
 Faire                        ok             70       62      2
 Sweetgreen                   ok             57       57      2
-DoorDash                     ok            393      393     10
+DoorDash                     ok            394      394     10
 ACLU                         ok             16       16      1
 Palantir                     ok            315      246      2
 Zoox                         ok            284      282      0
@@ -45,7 +45,7 @@ OpenAI                       ok            875      639      2
 Hims & Hers                  ok            142      132     17
 USAJobs (federal)            skipped         0        0      0   USAJOBS_API_KEY / USAJOBS_EMAIL not set
 
-Listings on site: 169  (new today: 3, removed as closed/expired: 1, carried over from failed sources: 0)
+Listings on site: 154  (new today: 0, removed as closed/expired: 15, carried over from failed sources: 0)
 
 CHECK THESE SOURCES:
   - Coursera: ERROR HTTPError: HTTP Error 404: Not Found
